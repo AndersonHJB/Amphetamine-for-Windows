@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <AssemblyName>Amphetamine</AssemblyName>
+    <RootNamespace>Amphetamine</RootNamespace>
+    <Product>Amphetamine for Windows</Product>
+    <Company>Amphetamine for Windows</Company>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <!-- The tray/app icon is drawn at runtime (see UI/IconFactory.cs),
+         so no binary .ico resource is required to build. -->
+  </PropertyGroup>
+
+</Project>
